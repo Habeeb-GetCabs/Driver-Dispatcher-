@@ -953,6 +953,85 @@ fun SettingsScreen(
             }
 
 
+            // About Get Taxi
+            Card(
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                shape = RoundedCornerShape(24.dp),
+                elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(24.dp))
+                    .testTag("about_get_taxi_card")
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(20.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Surface(
+                            color = Color(0xFFFFEBEE),
+                            shape = CircleShape,
+                            modifier = Modifier.size(42.dp)
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    imageVector = Icons.Default.Info,
+                                    contentDescription = null,
+                                    tint = Color(0xFFC62828),
+                                    modifier = Modifier.size(22.dp)
+                                )
+                            }
+                        }
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = "ABOUT GET TAXI",
+                                color = Color(0xFFC62828),
+                                fontWeight = FontWeight.Black,
+                                fontSize = 14.sp,
+                                letterSpacing = 1.sp
+                            )
+                            Text(
+                                text = "Driver App • Version 1.0",
+                                color = Color(0xFF64748B),
+                                fontSize = 11.sp
+                            )
+                        }
+                    }
+
+                    Text(
+                        text = "Get Taxi is a driver-focused taxi dispatch and meter companion designed to make everyday trip operations simpler. Drivers can receive trip alerts, track journeys with GPS, use the in-app fare meter, and review trip summaries and receipts from one place.",
+                        color = Color(0xFF334155),
+                        fontSize = 13.sp,
+                        lineHeight = 19.sp
+                    )
+
+                    HorizontalDivider(color = Color(0xFFE2E8F0))
+
+                    Text(
+                        text = "BUILT FOR DRIVERS",
+                        color = Color(0xFF64748B),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 10.sp,
+                        letterSpacing = 1.sp
+                    )
+                    Text(
+                        text = "• Trip dispatch alerts and updates\n• GPS-based trip and distance tracking\n• Built-in fare meter and trip controls\n• Trip history, summaries and receipts",
+                        color = Color(0xFF475569),
+                        fontSize = 12.sp,
+                        lineHeight = 20.sp
+                    )
+                    Text(
+                        text = "Thank you for being part of the Get Taxi driver network.",
+                        color = Color(0xFFC62828),
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 12.sp
+                    )
+                }
+            }
+
             Spacer(modifier = Modifier.height(80.dp)) // Avoid hiding behind FAB
         }
     }
